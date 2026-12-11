@@ -1,0 +1,27 @@
+name: SQL Injection Lab Tests
+
+on:
+  push:
+    paths:
+      - "examples/sql_injection/**"
+      - ".github/workflows/sql-injection-lab-tests.yml"
+  pull_request:
+    paths:
+      - "examples/sql_injection/**"
+      - ".github/workflows/sql-injection-lab-tests.yml"
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/sql_injection
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run isolated SQLite tests
+        run: python -m unittest discover -s tests -v
