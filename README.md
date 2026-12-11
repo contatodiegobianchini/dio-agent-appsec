@@ -2,6 +2,8 @@
 
 > Uma especialização educacional do DIO Agent para análise defensiva de vulnerabilidades e segurança de aplicações.
 
+![Testes do laboratório SQL Injection](https://github.com/contatodiegobianchini/dio-agent-appsec/actions/workflows/sql-injection-lab-tests.yml/badge.svg?branch=main)
+
 Este repositório é um fork independente de [digitalinnovationone/dio-agent](https://github.com/digitalinnovationone/dio-agent), mantido para o desafio de especialização de agentes da DIO. O projeto original não é alterado.
 
 ## Especialização escolhida
@@ -67,7 +69,7 @@ O exemplo reproduz o fluxo didático do desafio com escopo seguro:
 - Os dois exemplos usam apenas SQLite `:memory:`; nenhum servidor é iniciado e nenhum dado é transmitido pela rede.
 - O teste comprova que a entrada de demonstração pode contornar a verificação no exemplo vulnerável, mas não autentica na versão parametrizada.
 
-Consulte [o README do laboratório](examples/sql_injection/README.md) para executar a demonstração e os testes.
+Consulte [o README do laboratório](examples/sql_injection/README.md) para executar a demonstração e os testes. Os quatro testes automatizados também são executados pelo GitHub Actions em cada alteração relevante; a primeira execução desta versão concluiu com sucesso.
 
 **Limite importante:** o exemplo simplifica o armazenamento de senha para isolar SQL Injection. Não é um sistema de autenticação real nem um modelo para produção.
 
